@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Acceso a Todos los Proyectos</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        body { background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); min-height: 100vh; }
+        .project-card { 
+            transition: transform 0.3s, box-shadow 0.3s;
+            border: none;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+        .project-card:hover { 
+            transform: translateY(-5px); 
+            box-shadow: 0 8px 15px rgba(0,0,0,0.2);
+        }
+        .badge-count { font-size: 1.2rem; }
+        .icon { font-size: 3rem; }
+    </style>
+</head>
+<body>
+    <div class="container py-5">
+        <div class="row mb-5">
+            <div class="col-12 text-center text-white">
+                <h1 class="display-4 fw-bold mb-3">🚀 Acceso a Todos los Proyectos</h1>
+                <p class="lead">Navega por todos los proyectos disponibles</p>
+            </div>
+        </div>
+
+        <div class="row g-4">
+            <!-- Inventario Simple -->
+            <div class="col-md-6 col-lg-4">
+                <div class="card project-card h-100">
+                    <div class="card-body text-center">
+                        <div class="icon mb-3">📦</div>
+                        <h5 class="card-title">Inventario Simple</h5>
+                        <p class="text-muted mb-3">Sistema de gestión de productos</p>
+                        <div class="d-grid gap-2">
+                            <a href="inventario_simple/index.php" class="btn btn-primary">
+                                Ver Proyecto
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Proyecto Maquinaria -->
+            <div class="col-md-6 col-lg-4">
+                <div class="card project-card h-100">
+                    <div class="card-body text-center">
+                        <div class="icon mb-3">🚜</div>
+                        <h5 class="card-title">Maquinaria Agrícola</h5>
+                        <p class="text-muted mb-3">Gestión de equipos y mantenimiento</p>
+                        <div class="d-grid gap-2">
+                            <a href="proyecto_maquinaria/index.php" class="btn btn-primary">
+                                Ver Proyecto
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Bolsa Agrícola -->
+            <div class="col-md-6 col-lg-4">
+                <div class="card project-card h-100">
+                    <div class="card-body text-center">
+                        <div class="icon mb-3">🌾</div>
+                        <h5 class="card-title">Bolsa Agrícola</h5>
+                        <p class="text-muted mb-3">Marketplace de productos agrícolas</p>
+                        <div class="d-grid gap-2">
+                            <a href="bolsa_agricola/index.php" class="btn btn-primary">
+                                Ver Proyecto
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- E-commerce Orgánico -->
+            <div class="col-md-6 col-lg-4">
+                <div class="card project-card h-100">
+                    <div class="card-body text-center">
+                        <div class="icon mb-3">🛒</div>
+                        <h5 class="card-title">E-commerce Orgánico</h5>
+                        <p class="text-muted mb-3">Tienda de productos orgánicos</p>
+                        <div class="d-grid gap-2">
+                            <a href="ecommerce_organico/index.php" class="btn btn-primary">
+                                Ver Proyecto
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Finca Ganadera -->
+            <div class="col-md-6 col-lg-4">
+                <div class="card project-card h-100">
+                    <div class="card-body text-center">
+                        <div class="icon mb-3">🐄</div>
+                        <h5 class="card-title">Finca Ganadera</h5>
+                        <p class="text-muted mb-3">Gestión de ganado y reproducción</p>
+                        <div class="d-grid gap-2">
+                            <a href="finca_ganadera/index.php" class="btn btn-primary">
+                                Ver Proyecto
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Plataforma Educativa -->
+            <div class="col-md-6 col-lg-4">
+                <div class="card project-card h-100">
+                    <div class="card-body text-center">
+                        <div class="icon mb-3">📚</div>
+                        <h5 class="card-title">Plataforma Educativa</h5>
+                        <p class="text-muted mb-3">Sistema de cursos online</p>
+                        <div class="d-grid gap-2">
+                            <a href="plataforma_educativa/index.php" class="btn btn-primary">
+                                Ver Proyecto
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Academia Agrícola -->
+            <div class="col-md-6 col-lg-4">
+                <div class="card project-card h-100">
+                    <div class="card-body text-center">
+                        <div class="icon mb-3">🎓</div>
+                        <h5 class="card-title">Academia Agrícola</h5>
+                        <p class="text-muted mb-3">Capacitación para agricultores</p>
+                        <div class="d-grid gap-2">
+                            <a href="academia_agricola/index.php" class="btn btn-primary">
+                                Ver Proyecto
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Proyecto IoT/ML -->
+            <div class="col-md-6 col-lg-4">
+                <div class="card project-card h-100">
+                    <div class="card-body text-center">
+                        <div class="icon mb-3">🤖</div>
+                        <h5 class="card-title">IoT / Machine Learning</h5>
+                        <p class="text-muted mb-3">Sensores y predicciones</p>
+                        <div class="d-grid gap-2">
+                            <a href="proyecto_iot_ml/index.php" class="btn btn-primary">
+                                Ver Proyecto
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Proyecto Meteorológico -->
+            <div class="col-md-6 col-lg-4">
+                <div class="card project-card h-100">
+                    <div class="card-body text-center">
+                        <div class="icon mb-3">🌦️</div>
+                        <h5 class="card-title">Sistema Meteorológico</h5>
+                        <p class="text-muted mb-3">Datos climáticos y alertas</p>
+                        <div class="d-grid gap-2">
+                            <a href="proyecto_meteo/index.php" class="btn btn-primary">
+                                Ver Proyecto
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

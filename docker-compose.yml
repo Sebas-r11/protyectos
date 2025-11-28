@@ -1,0 +1,210 @@
+version: '3.8'
+services:
+  inventario_simple:
+    build: ./inventario_simple
+    container_name: inventario_simple_web
+    ports:
+      - "8081:80"
+    volumes:
+      - ./inventario_simple:/var/www/html
+    depends_on:
+      - inventario_simple_db
+  inventario_simple_db:
+    image: mysql:8.0
+    container_name: inventario_simple_db
+    environment:
+      MYSQL_ROOT_PASSWORD: rootpassword
+      MYSQL_DATABASE: inventario_simple
+      MYSQL_USER: appuser
+      MYSQL_PASSWORD: AsseRe11.
+    ports:
+      - "33061:3306"
+    volumes:
+      - inventario_simple_data:/var/lib/mysql
+
+  proyecto_maquinaria:
+    build: ./proyecto_maquinaria
+    container_name: proyecto_maquinaria_web
+    ports:
+      - "8082:80"
+    volumes:
+      - ./proyecto_maquinaria:/var/www/html
+    depends_on:
+      - proyecto_maquinaria_db
+  proyecto_maquinaria_db:
+    image: mysql:8.0
+    container_name: proyecto_maquinaria_db
+    environment:
+      MYSQL_ROOT_PASSWORD: rootpassword
+      MYSQL_DATABASE: maquinaria_agricola
+      MYSQL_USER: appuser
+      MYSQL_PASSWORD: AsseRe11.
+    ports:
+      - "33062:3306"
+    volumes:
+      - proyecto_maquinaria_data:/var/lib/mysql
+
+  bolsa_agricola:
+    build: ./bolsa_agricola
+    container_name: bolsa_agricola_web
+    ports:
+      - "8083:80"
+    volumes:
+      - ./bolsa_agricola:/var/www/html
+    depends_on:
+      - bolsa_agricola_db
+  bolsa_agricola_db:
+    image: mysql:8.0
+    container_name: bolsa_agricola_db
+    environment:
+      MYSQL_ROOT_PASSWORD: rootpassword
+      MYSQL_DATABASE: bolsa_agricola
+      MYSQL_USER: appuser
+      MYSQL_PASSWORD: AsseRe11.
+    ports:
+      - "33063:3306"
+    volumes:
+      - bolsa_agricola_data:/var/lib/mysql
+
+  ecommerce_organico:
+    build: ./ecommerce_organico
+    container_name: ecommerce_organico_web
+    ports:
+      - "8084:80"
+    volumes:
+      - ./ecommerce_organico:/var/www/html
+    depends_on:
+      - ecommerce_organico_db
+  ecommerce_organico_db:
+    image: mysql:8.0
+    container_name: ecommerce_organico_db
+    environment:
+      MYSQL_ROOT_PASSWORD: rootpassword
+      MYSQL_DATABASE: ecommerce_organico
+      MYSQL_USER: appuser
+      MYSQL_PASSWORD: AsseRe11.
+    ports:
+      - "33064:3306"
+    volumes:
+      - ecommerce_organico_data:/var/lib/mysql
+
+  finca_ganadera:
+    build: ./finca_ganadera
+    container_name: finca_ganadera_web
+    ports:
+      - "8085:80"
+    volumes:
+      - ./finca_ganadera:/var/www/html
+    depends_on:
+      - finca_ganadera_db
+  finca_ganadera_db:
+    image: mysql:8.0
+    container_name: finca_ganadera_db
+    environment:
+      MYSQL_ROOT_PASSWORD: rootpassword
+      MYSQL_DATABASE: finca_ganadera
+      MYSQL_USER: appuser
+      MYSQL_PASSWORD: AsseRe11.
+    ports:
+      - "33065:3306"
+    volumes:
+      - finca_ganadera_data:/var/lib/mysql
+
+  plataforma_educativa:
+    build: ./plataforma_educativa
+    container_name: plataforma_educativa_web
+    ports:
+      - "8086:80"
+    volumes:
+      - ./plataforma_educativa:/var/www/html
+    depends_on:
+      - plataforma_educativa_db
+  plataforma_educativa_db:
+    image: mysql:8.0
+    container_name: plataforma_educativa_db
+    environment:
+      MYSQL_ROOT_PASSWORD: rootpassword
+      MYSQL_DATABASE: plataforma_educativa
+      MYSQL_USER: appuser
+      MYSQL_PASSWORD: AsseRe11.
+    ports:
+      - "33066:3306"
+    volumes:
+      - plataforma_educativa_data:/var/lib/mysql
+
+  academia_agricola:
+    build: ./academia_agricola
+    container_name: academia_agricola_web
+    ports:
+      - "8087:80"
+    volumes:
+      - ./academia_agricola:/var/www/html
+    depends_on:
+      - academia_agricola_db
+  academia_agricola_db:
+    image: mysql:8.0
+    container_name: academia_agricola_db
+    environment:
+      MYSQL_ROOT_PASSWORD: rootpassword
+      MYSQL_DATABASE: academia_agricola
+      MYSQL_USER: appuser
+      MYSQL_PASSWORD: AsseRe11.
+    ports:
+      - "33067:3306"
+    volumes:
+      - academia_agricola_data:/var/lib/mysql
+
+  proyecto_iot_ml:
+    build: ./proyecto_iot_ml
+    container_name: proyecto_iot_ml_web
+    ports:
+      - "8088:80"
+    volumes:
+      - ./proyecto_iot_ml:/var/www/html
+    depends_on:
+      - proyecto_iot_ml_db
+  proyecto_iot_ml_db:
+    image: mysql:8.0
+    container_name: proyecto_iot_ml_db
+    environment:
+      MYSQL_ROOT_PASSWORD: rootpassword
+      MYSQL_DATABASE: proyecto_iot_ml
+      MYSQL_USER: appuser
+      MYSQL_PASSWORD: AsseRe11.
+    ports:
+      - "33068:3306"
+    volumes:
+      - proyecto_iot_ml_data:/var/lib/mysql
+
+  proyecto_meteo:
+    build: ./proyecto_meteo
+    container_name: proyecto_meteo_web
+    ports:
+      - "8089:80"
+    volumes:
+      - ./proyecto_meteo:/var/www/html
+    depends_on:
+      - proyecto_meteo_db
+  proyecto_meteo_db:
+    image: mysql:8.0
+    container_name: proyecto_meteo_db
+    environment:
+      MYSQL_ROOT_PASSWORD: rootpassword
+      MYSQL_DATABASE: meteo_agricola
+      MYSQL_USER: appuser
+      MYSQL_PASSWORD: AsseRe11.
+    ports:
+      - "33069:3306"
+    volumes:
+      - proyecto_meteo_data:/var/lib/mysql
+
+volumes:
+  inventario_simple_data:
+  proyecto_maquinaria_data:
+  bolsa_agricola_data:
+  ecommerce_organico_data:
+  finca_ganadera_data:
+  plataforma_educativa_data:
+  academia_agricola_data:
+  proyecto_iot_ml_data:
+  proyecto_meteo_data:
